@@ -453,6 +453,7 @@
     .card-uas     { --card-accent: var(--c-rose);   --accent-light: rgba(225, 29, 72, 0.12); }
     .card-jurnal  { --card-accent: var(--c-teal);   --accent-light: rgba(8, 145, 178, 0.12); }
     .card-modulajar { --card-accent: #2563eb; --accent-light: rgba(37, 99, 235, 0.14); }
+    .card-verifuas  { --card-accent: #059669; --accent-light: rgba(5, 150, 105, 0.14); }
 
     /* Card Header Area */
     .card-top {
@@ -1058,7 +1059,7 @@
     <div class="toolbar-row">
       <div class="welcome-meta">
         <span class="pill-unirow">🏛️ PPKN-FKIP-UNIROW</span>
-        <span class="pill-standard">🎓 7 Modul Otomatisasi OBE 2026</span>
+        <span class="pill-standard">🎓 8 Modul Otomatisasi OBE 2026</span>
       </div>
 
       <div class="filter-group">
@@ -1070,7 +1071,7 @@
 
         <!-- Category Tabs -->
         <div class="filter-tabs">
-          <button class="filter-tab active" data-cat="all" onclick="filterCategory('all', this)">🌟 Semua (7)</button>
+          <button class="filter-tab active" data-cat="all" onclick="filterCategory('all', this)">🌟 Semua (8)</button>
           <button class="filter-tab" data-cat="perencanaan" onclick="filterCategory('perencanaan', this)">📑 Perencanaan</button>
           <button class="filter-tab" data-cat="evaluasi" onclick="filterCategory('evaluasi', this)">🎯 Evaluasi &amp; Nilai</button>
           <button class="filter-tab" data-cat="catatan" onclick="filterCategory('catatan', this)">📖 Catatan</button>
@@ -1291,6 +1292,36 @@
         </div>
       </div>
 
+      <!-- CARD 8: VERIFIKASI SOAL UAS -->
+      <div class="skill-card card-verifuas" data-cat="evaluasi" data-keywords="verifikasi soal uas iso 21001 checklist 19 indikator cpmk gjm penjaminan mutu">
+        <div>
+          <div class="card-top">
+            <div class="card-icon-bubble">✅</div>
+            <div class="card-title-group">
+              <span class="card-step-badge">Langkah 8 · Penjaminan Mutu</span>
+              <h2 class="card-heading">Verifikasi Soal UAS</h2>
+              <div class="card-subtext">Formulir Mutu ISO 21001:2025 (62 MK)</div>
+            </div>
+          </div>
+          <p class="card-body-desc">
+            Live Editor &amp; Katalog 62 Formulir Verifikasi Soal UAS berbasis ISO 21001:2025: Checklist 19 indikator (A1–E3), pemetaan CPMK otomatis 100%, keputusan verifikasi, cetak PDF A4, dan unduh .docx ber-TTD.
+          </p>
+          <div class="card-pill-row">
+            <span class="feature-tag">✅ 19 Indikator ISO</span>
+            <span class="feature-tag">🎯 Validasi 100%</span>
+            <span class="feature-tag">📄 Cetak PDF &amp; .docx</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="https://mariofahmi.github.io/skillverifikasiSOAL/" target="_blank" class="btn-launch" title="Buka Portal Verifikasi Soal UAS">
+            🚀 Buka Aplikasi
+          </a>
+          <button class="btn-info" onclick="openModal('verifuas')" title="Lihat Panduan &amp; Detail Fitur">
+            ℹ️ Panduan
+          </button>
+        </div>
+      </div>
+
     </div>
   </main>
 
@@ -1455,6 +1486,21 @@
           'Evaluasi UTS/UAS, Glosarium, dan Daftar Pustaka',
           'Lembar Pengesahan lengkap ber-TTD Kaprodi & UJM',
           'Tersedia paket modul-ajar-unirow.skill untuk Antigravity/Cursor/Claude'
+        ]
+      },
+      verifuas: {
+        step: 'Langkah 8 · Penjaminan Mutu ISO 21001:2025',
+        icon: '✅',
+        title: 'Formulir Verifikasi Soal UAS — ISO 21001:2025 & OBE 2026',
+        live: 'https://mariofahmi.github.io/skillverifikasiSOAL/',
+        desc: 'Live Web Editor dan Katalog 62 Formulir Verifikasi Soal UAS resmi Program Studi PPKn FKIP UNIROW Tuban berbasis standar ISO 21001:2025 dan Permendikbudristek No. 53 Tahun 2023.',
+        features: [
+          'Katalog 62 Formulir Verifikasi Soal UAS (Semester 1–8)',
+          'Live Editor 3 Tab: Info MK, Checklist 19 Indikator (A1–E3), Pemetaan CPMK',
+          'Validasi otomatis total bobot pemetaan soal = 100%',
+          'Pratinjau A4 lengkap 6 bagian + Lembar Pengesahan ber-TTD',
+          'Cetak / Simpan PDF A4 Portrait rapi tanpa halaman kosong',
+          'Ekspor Word (.docx) hasil edit langsung di browser via JSZip'
         ]
       }
     };
