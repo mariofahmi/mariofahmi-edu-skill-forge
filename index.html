@@ -452,6 +452,7 @@
     .card-uts     { --card-accent: var(--c-purple); --accent-light: rgba(124, 58, 237, 0.12); }
     .card-uas     { --card-accent: var(--c-rose);   --accent-light: rgba(225, 29, 72, 0.12); }
     .card-jurnal  { --card-accent: var(--c-teal);   --accent-light: rgba(8, 145, 178, 0.12); }
+    .card-modulajar { --card-accent: #2563eb; --accent-light: rgba(37, 99, 235, 0.14); }
 
     /* Card Header Area */
     .card-top {
@@ -1057,7 +1058,7 @@
     <div class="toolbar-row">
       <div class="welcome-meta">
         <span class="pill-unirow">🏛️ PPKN-FKIP-UNIROW</span>
-        <span class="pill-standard">🎓 6 Modul Otomatisasi OBE 2026</span>
+        <span class="pill-standard">🎓 7 Modul Otomatisasi OBE 2026</span>
       </div>
 
       <div class="filter-group">
@@ -1069,7 +1070,7 @@
 
         <!-- Category Tabs -->
         <div class="filter-tabs">
-          <button class="filter-tab active" data-cat="all" onclick="filterCategory('all', this)">🌟 Semua (6)</button>
+          <button class="filter-tab active" data-cat="all" onclick="filterCategory('all', this)">🌟 Semua (7)</button>
           <button class="filter-tab" data-cat="perencanaan" onclick="filterCategory('perencanaan', this)">📑 Perencanaan</button>
           <button class="filter-tab" data-cat="evaluasi" onclick="filterCategory('evaluasi', this)">🎯 Evaluasi &amp; Nilai</button>
           <button class="filter-tab" data-cat="catatan" onclick="filterCategory('catatan', this)">📖 Catatan</button>
@@ -1260,6 +1261,36 @@
         </div>
       </div>
 
+      <!-- CARD 7: MODUL AJAR OBE 2026 -->
+      <div class="skill-card card-modulajar" data-cat="perencanaan" data-keywords="modul ajar bahan ajar obe 2026 case method lkm kajian jurnal scopus sinta cover biru">
+        <div>
+          <div class="card-top">
+            <div class="card-icon-bubble">📚</div>
+            <div class="card-title-group">
+              <span class="card-step-badge">Langkah 7 · Bahan Ajar</span>
+              <h2 class="card-heading">Modul Ajar OBE 2026</h2>
+              <div class="card-subtext">62 Bahan Ajar Berbasis RPS &amp; Case Method</div>
+            </div>
+          </div>
+          <p class="card-body-desc">
+            Katalog 62 Modul Ajar lengkap Semester 1–8 dan skill AI generator: 14 Kegiatan Belajar mendalam, Kajian Jurnal Scopus/SINTA, LKM Case Method 4 langkah, cover biru tenang, serta Lembar Pengesahan ber-TTD resmi.
+          </p>
+          <div class="card-pill-row">
+            <span class="feature-tag">📚 62 Modul (.docx)</span>
+            <span class="feature-tag">🔬 Kajian Jurnal</span>
+            <span class="feature-tag">🧩 LKM Case Method</span>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="https://mariofahmi.github.io/modulajarppkn2026/" target="_blank" class="btn-launch" title="Buka Portal Modul Ajar OBE 2026">
+            🚀 Buka Aplikasi
+          </a>
+          <button class="btn-info" onclick="openModal('modulajar')" title="Lihat Panduan &amp; Detail Fitur">
+            ℹ️ Panduan
+          </button>
+        </div>
+      </div>
+
     </div>
   </main>
 
@@ -1407,6 +1438,23 @@
           'Kolom hari, tanggal, jam siap diisi manual/ketik',
           'Lembar tanda tangan pengesahan dosen & Dekanat',
           'Format pas 1 halaman utuh tanpa terpotong'
+        ]
+      },
+      modulajar: {
+        step: 'Langkah 7 · Bahan Ajar Perkuliahan',
+        icon: '📚',
+        title: 'Modul Ajar OBE 2026 — 62 Bahan Ajar Resmi UNIROW',
+        live: 'https://mariofahmi.github.io/modulajarppkn2026/',
+        desc: 'Portal katalog 62 Modul Ajar lengkap Semester 1–8 (950.000+ kata) dan Custom AI Skill generator untuk menyusun bahan ajar berbasis RPS Kurikulum OBE 2026 secara otomatis dan terstandar.',
+        features: [
+          'Katalog 62 Modul Ajar siap unduh (.docx) Semester 1–8',
+          'Sampul depan A4 biru tenang resmi berlogo UNIROW',
+          '14 Kegiatan Belajar mendalam (Minggu 1–7 & 9–15)',
+          'Integrasi Kajian Jurnal Terkini (Scopus & SINTA)',
+          'Studi Kasus & LKM Case Method 4 Langkah terstruktur',
+          'Evaluasi UTS/UAS, Glosarium, dan Daftar Pustaka',
+          'Lembar Pengesahan lengkap ber-TTD Kaprodi & UJM',
+          'Tersedia paket modul-ajar-unirow.skill untuk Antigravity/Cursor/Claude'
         ]
       }
     };
